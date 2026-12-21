@@ -1,9 +1,6 @@
 <div align="center">
 
-<svg width="60" height="60" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M16 4a12 12 0 1 1-10.39 6" stroke="#2563EB" stroke-width="4.6" stroke-linecap="round"/>
-  <circle cx="16" cy="16" r="4.2" fill="#3B82F6"/>
-</svg>
+<img src="assets/logo.svg" width="56"/>
 
 # Insync Share
 
@@ -52,17 +49,44 @@ Sharing a quick snippet, a few files, or a fast group poll shouldn't require cre
 
 ---
 
+
 ## Screenshots
 
-> *Tip: Upload screenshots into a `screenshots/` folder in this repo and replace the links below.*
+### Desktop Experience
 
-| Home (Desktop) | Home (Mobile) | Live Ballot |
-| :---: | :---: | :---: |
-| *Add `screenshots/home-desktop.png`* | *Add `screenshots/home-mobile.png`* | *Add `screenshots/poll.png`* |
+<div align="center">
+  <img src="screenshots/home-desktop.PNG" width="720" alt="Insync Share Desktop Homepage" />
+</div>
 
-| Text Sharing | Multi-File Sharing | Share Success & QR |
-| :---: | :---: | :---: |
-| *Add `screenshots/text.png`* | *Add `screenshots/files.png`* | *Add `screenshots/share-qr.png`* |
+### Mobile Experience
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>Home</strong><br/><br/>
+      <img src="screenshots/home-mobile.png" width="160" alt="Mobile Homepage" />
+    </td>
+    <td align="center" width="33%">
+      <strong>Live Ballot</strong><br/><br/>
+      <img src="screenshots/poll.png" width="160" alt="Mobile Live Poll" />
+    </td>
+    <td align="center" width="33%">
+      <strong>Text Sharing</strong><br/><br/>
+      <img src="screenshots/text.png" width="160" alt="Mobile Text Sharing" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>File Sharing</strong><br/><br/>
+      <img src="screenshots/files.png" width="160" alt="Mobile File Sharing" />
+    </td>
+    <td align="center">
+      <strong>Share Success & QR</strong><br/><br/>
+      <img src="screenshots/share-qr.png" width="160" alt="Share Success and QR Code" />
+    </td>
+    <td></td>
+  </tr>
+</table>
 
 ---
 
