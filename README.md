@@ -64,25 +64,25 @@ Sharing a quick snippet, a few files, or a fast group poll shouldn't require cre
   <tr>
     <td align="center" width="33%">
       <strong>Home</strong><br/><br/>
-      <img src="screenshots/home-mobile.png" width="160" alt="Mobile Homepage" />
+      <img src="screenshots/home-mobile.PNG" width="160" alt="Mobile Homepage" />
     </td>
     <td align="center" width="33%">
       <strong>Live Ballot</strong><br/><br/>
-      <img src="screenshots/poll.png" width="160" alt="Mobile Live Poll" />
+      <img src="screenshots/poll.PNG" width="160" alt="Mobile Live Poll" />
     </td>
     <td align="center" width="33%">
       <strong>Text Sharing</strong><br/><br/>
-      <img src="screenshots/text.png" width="160" alt="Mobile Text Sharing" />
+      <img src="screenshots/text.PNG" width="160" alt="Mobile Text Sharing" />
     </td>
   </tr>
   <tr>
     <td align="center">
       <strong>File Sharing</strong><br/><br/>
-      <img src="screenshots/files.png" width="160" alt="Mobile File Sharing" />
+      <img src="screenshots/files.PNG" width="160" alt="Mobile File Sharing" />
     </td>
     <td align="center">
       <strong>Share Success & QR</strong><br/><br/>
-      <img src="screenshots/share-qr.png" width="160" alt="Share Success and QR Code" />
+      <img src="screenshots/share-qr.PNG" width="160" alt="Share Success and QR Code" />
     </td>
     <td></td>
   </tr>
