@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="assets/logo.svg" width="56"/>
+<img src="assets/logo.svg" width="56" alt="Insync Share Logo"/>
 
 # Insync Share
 
@@ -49,44 +50,47 @@ Sharing a quick snippet, a few files, or a fast group poll shouldn't require cre
 
 ---
 
-
 ## Screenshots
 
 ### Desktop Experience
 
 <div align="center">
-  <img src="screenshots/home-desktop.PNG" width="720" alt="Insync Share Desktop Homepage" />
+  <img src="screenshots/home-desktop.PNG" width="720" alt="Insync Share Desktop Homepage"/>
 </div>
 
 ### Mobile Experience
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Home</strong><br/><br/>
-      <img src="screenshots/home-mobile.PNG" width="160" alt="Mobile Homepage" />
-    </td>
-    <td align="center" width="33%">
-      <strong>Live Ballot</strong><br/><br/>
-      <img src="screenshots/poll.PNG" width="160" alt="Mobile Live Poll" />
-    </td>
-    <td align="center" width="33%">
-      <strong>Text Sharing</strong><br/><br/>
-      <img src="screenshots/text.PNG" width="160" alt="Mobile Text Sharing" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <strong>File Sharing</strong><br/><br/>
-      <img src="screenshots/files.PNG" width="160" alt="Mobile File Sharing" />
-    </td>
-    <td align="center">
-      <strong>Share Success & QR</strong><br/><br/>
-      <img src="screenshots/share-qr.PNG" width="160" alt="Share Success and QR Code" />
-    </td>
-    <td></td>
-  </tr>
-</table>
+<div align="center">
+
+**Home**
+
+<img src="screenshots/home-mobile.PNG" width="220" alt="Insync Share Mobile Homepage"/>
+
+<br/>
+
+**Live Ballot**
+
+<img src="screenshots/poll.PNG" width="220" alt="Insync Share Mobile Live Poll"/>
+
+<br/>
+
+**Text Sharing**
+
+<img src="screenshots/text.PNG" width="220" alt="Insync Share Mobile Text Sharing"/>
+
+<br/>
+
+**File Sharing**
+
+<img src="screenshots/files.PNG" width="220" alt="Insync Share Mobile File Sharing"/>
+
+<br/>
+
+**Share Success & QR**
+
+<img src="screenshots/share-qr.PNG" width="220" alt="Insync Share Share Success and QR Code"/>
+
+</div>
 
 ---
 
